@@ -1,1 +1,0 @@
-Nebula room-list server update. Replace server.js in your GitHub repository with this version, commit/push, then redeploy Render. Supports public room, named private rooms and listing active private rooms. It syncs player positions only, not authoritative collisions/food/game rules yet.
